@@ -1,0 +1,7 @@
+bitcoin2050-mempool-cluster
+Copyright 2026 Mounir R'Quiba
+
+Part of tests/data comes from the tests, the benchmarks and the fuzzing corpora of Bitcoin Core
+(commit f0de87f, version 32.1), and so do the diagrams of tests/orders_of_other_nodes.rs.
+Copyright (c) 2009-2026 The Bitcoin Core developers, under the MIT license. They are no part of
+the library. See tests/data/README.md.
