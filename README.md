@@ -1,5 +1,7 @@
 # bitcoin2050-mempool-cluster
 
+[![tests](https://github.com/bitcoin-2050/mempool-cluster/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/mempool-cluster/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-mempool-cluster)](https://crates.io/crates/bitcoin2050-mempool-cluster) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-mempool-cluster)](https://docs.rs/bitcoin2050-mempool-cluster) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/bitcoin-2050/mempool-cluster/blob/main/LICENSE)
+
 ![bitcoin2050-mempool-cluster puts a transaction that pays well, and the parent that it needs, together in a block, before one that pays less.](https://bitcoin2050.org/pictures/mempool-cluster/cover.svg)
 
 A miner has room for one block, and more transactions waiting than fit. Some depend on others. This crate finds the best order for those that do, then fills the block from the best paid down, as nodes do. Nothing in it asks for a transaction: [tasks that wait for others](#tasks-that-wait-for-others) have a best order too.
